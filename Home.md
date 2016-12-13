@@ -1,5 +1,5 @@
-Welcome to the molecular-dynamics wiki!
-**Note: This wiki is currently under construction**
+Welcome to the molecular-dynamics wiki!  
+**Note:** This wiki is currently under construction
 
 How to start learning molecular dynamics (suggested reading order):
 
