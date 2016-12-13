@@ -1,5 +1,3 @@
-# PyMOL
-
 ## Overview
 
 ## Getting Started
