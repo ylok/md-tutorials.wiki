@@ -13,4 +13,6 @@ Other components include a 128 GB SSD for the operating system, 64 GB of RAM (4x
 
 ## Notes about the system
 
+(more to come)
+
 
