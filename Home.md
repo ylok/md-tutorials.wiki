@@ -2,10 +2,10 @@ Welcome to the molecular-dynamics wiki!
 
 How to start learning molecular dynamics (suggested reading order):
 
-**Introduction**
-0 Cluster specifications
+**Introduction**  
+01.  Cluster specifications
 
-**Software**
-0 PyMOL
+**Software**  
+02.  PyMOL
 
 Thanks for viewing.
