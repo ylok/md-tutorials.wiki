@@ -1,4 +1,3 @@
-# Cluster Specifications
 ## Components
 **Motherboard** Gigabyte Z170X-Gaming G1  
    
