@@ -1,6 +1,6 @@
-Welcome to the molecular-dynamics-tutorials wiki!   
+Welcome to the mdmm-tutorials wiki!   
 
-How to start learning molecular dynamics (suggested reading order):
+How to start learning molecular dynamics/modelling (suggested reading order):
 
 **Introduction**  
 01.  Cluster specifications
