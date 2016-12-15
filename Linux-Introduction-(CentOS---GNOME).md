@@ -9,14 +9,18 @@ The desktop has a tool-bar (similar to MacBooks/macOS). If you click on 'Activit
 Some key applications you may want to download and/or put on your toolbar are:
 * **Firefox** to browse the web
 * **Files** to view your files
-* **Gedit** to write any type of file
+* **Gedit** to write files
 * **Utilities Manager** to monitor your computer
 * **Terminal** to run commands and scripts
 
 ## Terminal
-[Text describing this section]
 
-[Text describing first code section]
+#### What is it
+The terminal is a command-line interface allowing you to interact with the computer. You can manipulate files,  execute programs, check hardware sensors or network connections, and the list goes on. It is only text-based, but don't let that deter you. With practice you'll become more comfortable. 
+
+There are different types of shells (or programming languages) that can be run inside the terminal. The default script on our computer, and the one we will be talking about for this tutorial, is 'bash'. Try some of the commands below to see what they can do.
+
+#### Checking temperatures and processes
 ```
 $ sensors
 $ nvidia-smi
@@ -24,21 +28,21 @@ $ watch -n3 sensors
 $ watch -n4 'sensors && nvidia-smi'
 $ top
 ```
-**Note:** Hold the keys 'Ctrl + C' to end a command that is running in the terminal.
+Commands like `sensors` and `nvidia-smi` allow you to view the temperatures of the CPU or GPUs. By adding a `watch -nX` to the beginning of the command, the temperatures and other information will be updated every X seconds. The `top` command shows a list of the current processes and automatically updates every few seconds. Hold the keys 'Ctrl + C' to end a command that is running in the terminal.
 
-[Text for next code section]
+#### Maneuvering through the file-system 
 ```
 $ ls
-$ ls -trl
 $ ll
-$ cd ~
-$ cd ..
+$ ls -trl
 $ cd <relative-path>
 $ cd /<absolute-path>
+$ cd ~
+$ cd ..
 ```
-**Note:** `.` represents the current directory the terminal is occupying. `.`/`~`/`..` can be combined in a relative or absolute path. 
+Commands like `ls` and `ll` display the contents of the directory where the shell is currently located. The `-trl` after `ls` are called options, and they can be used to modify the behavior of a specific command. `cd` allows you to change the directory you are in. You can use a relative or absolute path to move around, as well as special keywords such as `~` (the user's home directory) or `..` (the parent directory of the current one). `.` represents the current directory the terminal is occupying. `.`/`~`/`..` can be combined in a relative or absolute path. 
 
-[Text for final code section]
+#### Running programs
 ```
 $ gedit
 $ nvidia-settings
@@ -51,10 +55,12 @@ $ nano
 $ vim
 $ man <command>
 ```
+Different programs such as gedit or the python interpreter can be opened from the terminal with their own command. Programs you download can too be accessed this way, with some finagling. While `gedit` is a text-editor with a GUI, both `nano` and `vim` are text-editors that run inside the terminal. `man` acts like a manual and will display the documentation for a given command. For example, `man ls` and you can look up the effects of the different options mentioned earlier.
 
-Some of the commands shown here like `ls` or `cd` are a part of the Bourne-Again Shell (bash). Bash is a scripting language and can be used to automate program executions. Apart from a few scripts, however, we do not use bash for molecular dynamics/modelling. But knowing how to interact with the terminal to check temperatures, run simulations, and access the python interpreter will be important for md/m. 
+#### Conclusion
+The terminal is a powerful tool that can increase your efficiency when doing molecular dynamics/modeling tasks. It is also deceptive. While it is necessary to understand how bash/the terminal works for these tutorials, a superficial knowledge will do. Knowing how to check temperatures, change directories, and run programs (all explained here) are all you will need to run your own simulations.
 
-**Note:** You can open a terminal inside the directory your are currently viewing with Files by right-clicking inside the application itself and selecting the appropriate option.
+That said, the more comfortable you are with the terminal (and Linux in general), the easier it will be to fix errors when they pop up and take care of your system. For information on bash, including answers to questions such as how to know what shell you're running and what is the difference between an absolute and relative path, see 'bash/Linux'.
 
 ## A Linux Story: Updating Graphics Drivers
 (more to come)
