@@ -2,11 +2,11 @@
 
 Hit the power button to turn on the computer. At different stages in the boot process you will be able to enter into the BIOS or change the kernel (i.e. OS) to a previous version. Eventually you will reach the login screen and be able to enter into the desktop.
 
-The desktop has a tool-bar (similar to MacBooks/macOS). If you click on 'Activities' in the top-left corner of the screen you can see all the windows open on the current desktop. Also on this elevated view you can view more of your applications, look at notifications, and manage your desktops. The time/date and the shutdown button can be found on this top bar as well.
+The desktop has a tool-bar (similar to MacBooks/macOS). If you click on 'Activities' in the top-left corner of the screen you can see all the windows open on the current desktop. Also from this elevated view you can view more of your applications, look at notifications, and manage your desktops. The time/date and the shutdown button can be found on the top bar as well.
 
 **Note:** Ctrl+Alt+Up/Down-Arrow shifts between desktops.
 
-Some key applications you may want to download and put on your toolbar are:
+Some key applications you may want to download and/or put on your toolbar are:
 * **Firefox** to browse the web
 * **Files** to view your files
 * **Gedit** to write any type of file
