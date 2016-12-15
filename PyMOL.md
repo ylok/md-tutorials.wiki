@@ -14,7 +14,7 @@ In the menu-panel, go to *File -> Open* and click on the file you would like to 
 
     PyMOL>fetch 3QM4  
 
-After opening, use your file to change the view...
+After opening, use your mouse to change the view...
 * left-click rotates around
 * right-click zooms in or out 
 * scroll-wheel changes the cutting depth 
