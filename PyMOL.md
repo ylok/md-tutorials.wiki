@@ -1,4 +1,4 @@
-# Getting Started
+## Getting Started
 
 #### Downloading PyMOL
 If you are a student or teacher, you can down a free Educational-Use-Only PyMOL build [here](http://pymol.org/edu/?q=educational/). Otherwise you can purchase a subscription at <http://pymol.org/>. 
@@ -48,7 +48,7 @@ Also, on the command line:
 
 These commands allow you to set the transparency of a single object or all the objects in the PyMOL session. Range: 0.0 to 1.0
 
-# Select, extract, delete
+## Select, extract, delete
 
 Clicking on an object in the display screen will select the specific residue of the object you clicked on. In a protein, this means you can individually select the amino acids of the protein. You can also select individual residues by clicking on the residues in the amino-acid sequence if displayed (see previous section). Clicking on multiple residues will increase your selection. Your selection will be stored with the name '(sele)'.
 
@@ -72,19 +72,19 @@ Each selection can be turned into a new object. Alternatively, you can duplicate
 
 These functions can be combined to give you incredible insight to your system with a few simple commands. For instance, say you are studying a protein with a ligand bound in the active site and want to know what residues are within 10 angstroms of it. First, select the ligand and copy it to its own object. Then use the select 'around' and 'byres' commands to get all the residues within 10 angstroms of it from other objects. Copy the selection to a new object and color this object black so you can recognize it from the other amino acids. 
 
-# Saving files
+## Saving files
 
 (more to come)
 
-# Autodock notes
+## Autodock notes
 
 (more to come)
 
-# "Copy-and-paste" modeling
+## "Copy-and-paste" modeling
 
 (more to come)
 
-# Conclusion and more information
+## Conclusion and more information
 For a more extensive and thorough tutorial of PyMOL, check out <http://pymol.sourceforge.net/newman/user/toc.html>.  
 
 You can use the up-and-down arrows to view previous commands in the PyMOL command interface.
