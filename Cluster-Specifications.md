@@ -21,6 +21,6 @@ Each GPU on our cluster can run one simulation and therefore four different simu
 
 Overall, we've been happy with the system we've built. The components barely fit into the Rosewill case although the case is already huge. Temperatures are also a concern when all four GPUs are running a simulation. Lately, we have not run more than two simulations at a time. Cutting back on the number of GPUs from four to two could solve both problems as well as reduce the price of the machine by $1500. However having four GPUs has given us more capacity and extra flexibility when we've needed it, especially when we are running multiple one microsecond simulations that take over two weeks to finish.
 
-Thanks for reading. Ylok.
-
 **Note** Each GPU could run more than one simulation at a time by switching back and forth between them. But running more that one simulation on a single GPU would extend the time it takes for any one to finish.
+
+Thanks for reading. Ylok.
