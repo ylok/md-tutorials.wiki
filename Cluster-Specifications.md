@@ -5,7 +5,7 @@
 **GPU** Corsair / MSI Hydro GFX-GTX 980Ti  (Quantity: 4)  
 **CPU Cooler** Corsair H60  
 
-Other components include a 128 GB SSD for the operating system, 64 GB of RAM (4x16GB), a 5TB internal hard-drive, and a monitor. The components fit barely inside a Rosewill Nighthawk 117 casing (25" x 24" x 12").
+Other components include a 128 GB SSD for the operating system, 64 GB of RAM (4x16GB), a 5 TB internal hard-drive, and a monitor. The components fit barely inside a Rosewill Nighthawk 117 casing (25" x 24" x 12").
 
 ## Software
 **Operating System** Linux  
