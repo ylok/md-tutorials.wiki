@@ -1,12 +1,9 @@
 ## Getting Started
 
-#### Downloading PyMOL
+#### Downloading & Opening PyMOL
 If you are a student or teacher, you can down a free Educational-Use-Only PyMOL build [here](http://pymol.org/edu/?q=educational/). Otherwise you can purchase a subscription at <http://pymol.org/>. 
 
-#### Opening PyMOL
-Once downloaded and installed, open the application by clicking on the icon. Alternatively, you can access the application via terminal. Learn more about using PyMOL in the terminal at this wiki: <https://pymolwiki.org/index.php/Command_Line_Options>
-    
-PyMOL opens with two windows: one with a menu-bar and one where eventually objects will be displayed. On the bottom of each is a command-line interface `PyMOL>` where, like the terminal, you can interact directly with PyMOL instead of using the GUI.
+Once downloaded and installed, open the application by clicking on the icon. Alternatively, you can access the application via terminal. Learn more about using PyMOL in the terminal at this wiki: <https://pymolwiki.org/index.php/Command_Line_Options>. PyMOL opens with two windows: one with a menu-bar and one where eventually objects will be displayed. On the bottom of each is a command line interface `PyMOL>` where, like the terminal, you can interact directly with PyMOL instead of using the GUI.
 
 #### Opening a file and display controls
 
@@ -20,7 +17,7 @@ After opening, use your mouse to change the view...
 * scroll-wheel changes the cutting depth 
 * wheel-click translates the screen
 
-The object should appear in the right-hand panel in the display window. Click on the object's name or one of the five letters (A, S, H, L, or C) to modify how the object is displayed. For example, _A -> preset -> pretty_ will create an eye-pleasing image of your protein, the objects we'll be studying. Also, at the very bottom of this panel are some movie buttons (more on these later) and other buttons that allow you to toggle the sequence display, a showcase view, and full-screen.
+The object should appear in the right-hand panel in the display window. Click on the object's name or one of the five letters (A, S, H, L, or C) to modify how the object is displayed. For example, _A -> preset -> pretty_ will create an eye-pleasing image of your protein, the objects we'll be studying. Also, at the very bottom of this panel are some movie buttons (more on these in another guide) and other buttons that allow you to toggle the sequence display, a showcase view, and full-screen.
 
 #### More controls
 * _Display -> Background -> White_ - change the background of PyMOL to white  
@@ -64,18 +61,11 @@ These functions can be combined to give you incredible insight to your system wi
 
 ## Saving files
 
-(more to come)
+In the window with the menu-bar, if you click on _File_ you will have a number of options by which to save your work. You can save everything in PyMOL and return to it later (_File -> Save Session As..._), only a specific object (_File -> Save Molecule..._), or an image of your display window (_File -> Save Image As_). 
 
-## Autodock notes
-
-(more to come)
-
-## "Copy-and-paste" modeling
-
-(more to come)
+_File -> Save Molecule..._ also has some unique abilities. If you click on more than one object, you can save all objects to a single .pdb (in the case of a protein). If you want the FASTA sequence of your protein, save your protein with the .fasta extension. This task can also be accomplished in the command-line: `PYMOL> save 3tbg.fasta, 3tbg`
 
 ## Conclusion and more information
-For a more extensive and thorough tutorial of PyMOL, check out <http://pymol.sourceforge.net/newman/user/toc.html>.  
+For a more extensive and thorough tutorial of PyMOL, check out <http://pymol.sourceforge.net/newman/user/toc.html>. You can jump to the section about the command line [here](http://pymol.sourceforge.net/newman/user/S0210start_cmds.html). For a list of the possible commands, check out <http://pymol.org/pymol-command-ref.html>. You can also check out the <https://pymolwiki.org/> or search online via Google, etc... for more information. The PyMOL command line also runs python commands and scripts, and you can use the up-and-down arrows to view previous commands.
 
-
-You can use the up-and-down arrows to view previous commands in the PyMOL command interface.
+Thanks for reading. Ylok.
