@@ -26,7 +26,7 @@ $ top
 ```
 **Note:** Hold the keys 'Ctrl + C' to end a command that is running in the terminal.
 
-[text for next code section]
+[Text for next code section]
 ```
 $ ls
 $ ls -trl
@@ -38,7 +38,7 @@ $ cd /<absolute-path>
 ```
 **Note:** `.` represents the current directory the terminal is occupying. `.`/`~`/`..` can be combined in a relative or absolute path. 
 
-[text for final code section]
+[Text for final code section]
 ```
 $ gedit
 $ nvidia-settings
