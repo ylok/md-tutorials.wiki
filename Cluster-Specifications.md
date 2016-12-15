@@ -9,9 +9,11 @@ Other components include a 128 GB SSD for the operating system, 64 GB of RAM (4x
 
 ## Software
 **Operating System** Linux  
-**Distribution** CentOS 7  
+**Linux Distribution** CentOS 7  
 **Graphical User Interface** GNOME  
-**Browser** Firefox
+**Browser** Firefox  
+**Molecular Dynamics/Modelling Software**  
+PyMOL, Chimera, Autodock, Autodock Vina, Amber 16, VMD, Python 2.7 (Anaconda distribution)
 
 ## Notes about the system
 
