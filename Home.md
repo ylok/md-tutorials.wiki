@@ -1,7 +1,9 @@
 ## mdmm-tutorials wiki
-Welcome to the mdmm-tutorials wiki!   
+Welcome to the mdmm-tutorials wiki! 
 
-**Note:** This wiki is currently under construction
+This wiki will walk you through how to run molecular dynamics simulations for a protein specifically.
+
+**Note:** This wiki is currently under construction.
 
 ## Overview
 #### First, you need a computer.  
@@ -24,7 +26,7 @@ Welcome to the mdmm-tutorials wiki!
 ***   
 
 #### More than just balls and sticks: generating parameters  
-* Gaussian & the RED Server Development 
+* What are parameters?
 
 ***
 
