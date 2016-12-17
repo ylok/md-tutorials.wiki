@@ -7,10 +7,11 @@ Once downloaded and installed, open the application by clicking on the icon. Alt
 
 #### Opening a file and display controls
 
-In the window with the menu-bar, go to _File -> Open_ and click on the file you would like to open (e.g. file.pdb). Alternatively, if your file is on the Protein DataBank (PDB), you can use the command line to download files from their website:
+In the window with the menu-bar, go to _File -> Open_ and click on the file you would like to open (e.g. file.pdb). Alternatively, if your file is on the Protein DataBank (PDB), you can use the command line to download files from their website.
 ```
 PyMOL>fetch 3QM4 
 ```
+
 After opening, use your mouse to change the view...
 * left-click rotates around
 * right-click zooms in or out 
@@ -21,7 +22,7 @@ The object should appear in the right-hand panel in the display window. Click on
 
 ## Select, extract, delete
 #### Select
-Clicking on an object in the display screen will select the specific residue of the object you clicked on. In a protein, this means you can individually select the amino acids of the protein. You can also select individual residues by clicking on the residues in the sequence display. The sequence display, at the top of the display window, has the primary structure of the protein. It also has the hierarchy of containers in PyMOL that make up your object. You can click on multiple residues, and your selection will be stored with the name '(sele)'.
+Clicking on an object in the display screen will select the specific residue of the object you clicked on. This residue can either be an amino acid or other molecule. You can also select individual residues by clicking on the residues in the sequence display. The sequence display, at the top of the display window, has the primary structure of the protein. It also has the hierarchy of containers in PyMOL that make up your object. You can click on multiple residues, and your selection will be stored with the name '(sele)'.
 
 The command-line can be helpful here too. Some examples:
 ```
@@ -59,11 +60,11 @@ Also, on the command line:
 
 These commands allow you to set the transparency of a single object or all the objects in the PyMOL session. Range: 0.0 to 1.0
 
-## Saving files
+## Saving (and combining) files
 
 In the window with the menu-bar, if you click on _File_ you will have a number of options by which to save your work. You can save everything in PyMOL and return to it later (_File -> Save Session As..._), only a specific object (_File -> Save Molecule..._), or an image of your display window (_File -> Save Image As_). 
 
-_File -> Save Molecule..._ also has some unique abilities. If you click on more than one object, you can save all objects to a single .pdb (in the case of a protein). If you want the FASTA sequence of your protein, save your protein with the .fasta extension. This task can also be accomplished in the command-line: `PYMOL> save 3tbg.fasta, 3tbg`
+_File -> Save Molecule..._ also has some unique abilities. If you hold 'Ctrl' and click on more than one object, you can save all objects to a single .pdb. If you want the FASTA sequence of your protein, save your protein with the .fasta extension. This task can also be accomplished in the command-line: `PYMOL> save 3tbg.fasta, 3tbg`
 
 ## Conclusion and more information
 For a more extensive and thorough tutorial of PyMOL, check out <http://pymol.sourceforge.net/newman/user/toc.html>. You can jump to the section about the command line [here](http://pymol.sourceforge.net/newman/user/S0210start_cmds.html). For a list of the possible commands, check out <http://pymol.org/pymol-command-ref.html>. You can also check out the <https://pymolwiki.org/> or search online via Google, etc... for more information. The PyMOL command line also runs python commands and scripts, and you can use the up-and-down arrows to view previous commands.
