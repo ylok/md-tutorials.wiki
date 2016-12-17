@@ -1,18 +1,50 @@
+## mdmm-tutorials wiki
 Welcome to the mdmm-tutorials wiki!   
 
-How to start learning molecular dynamics/modelling (suggested reading order):
+**Note:** This wiki is currently under construction
 
-**Introduction**   
-01.  Cluster specifications  
-02.  Linux Introduction (CentOS / GNOME)  
+## Overview
+#### First, you need a computer.  
+* Cluster specifications  
+* Linux Introduction (CentOS / GNOME)  
 
-**Software**  
-03.  PyMOL  
+***  
 
-**More Information**  
-XX. bash / Linux
+#### Starting from scratch: initial structure  
+* How do I get a structure to build my model?
 
-Thanks for viewing.
+***  
+
+#### Build the perfect 3D model: structure editing  
+* PyMOL - extract and combine 
+* Chimera - mutate residues
+* Autodock - molecular gymnastics 
+* Gedit - the ultimate model editor
+
+***   
+
+#### More than just balls and sticks: generating parameters  
+* Gaussian & the RED Server Development 
 
 ***
-**Note:** This wiki is currently under construction
+
+#### Ready to go? Let's roll: running a simulation  
+* Amber Part 1: LEaP   
+* Amber Part 2: pmemd.cuda  
+
+***
+
+#### Now what?  
+* Python/pytraj  
+ 
+***
+
+**More Information** 
+* more bash and Linux  
+* What if my model (protien) is missing a region?
+
+***
+
+## Conclusion
+
+Thanks for viewing. Ylok.
