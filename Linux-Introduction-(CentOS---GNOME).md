@@ -60,7 +60,7 @@ Different programs such as gedit or the python interpreter can be opened from th
 #### Conclusion
 The terminal is a powerful tool that can increase your efficiency when doing molecular dynamics/modeling tasks. It is also deceptive. While it is necessary to understand how bash/the terminal works for these tutorials, a superficial knowledge will do. Knowing how to check temperatures, change directories, and run programs (all explained here) are all you will need to run your own simulations.
 
-That said, the more comfortable you are with the terminal (and Linux in general), the easier it will be to fix errors when they pop up and take care of your system. For information on bash, including answers to questions such as how to know what shell you're running and what is the difference between an absolute and relative path, see [bash/Linux](https://github.com/ylok/mdmm-tutorials/wiki/bash,-Linux).
+That said, the more comfortable you are with the terminal (and Linux in general), the easier it will be to fix errors when they pop up and take care of your system. For information on bash, including answers to questions such as how to know what shell you're running and what is the difference between an absolute and relative path, see "More Information" on the Home page.
 
 ## A Linux Story: Updating Graphics Drivers
 (more to come)
