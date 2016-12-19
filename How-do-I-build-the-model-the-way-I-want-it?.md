@@ -3,7 +3,7 @@
 This section is an overview of the types of things we can do to the initial structure of our model to make them the way we want them to be and the tools we use to accomplish them.
 
 * PyMOL: extract and delete pieces from our file, as well as combine two files into one.
-* Chimera: mutate amino acid residues
+* UCSF Chimera: mutate amino acid residues
 * Autodock: twisting a ligand so it fits inside or near the protein
 * Gedit: everything, or formatting
 
