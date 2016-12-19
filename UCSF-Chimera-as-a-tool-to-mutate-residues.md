@@ -31,6 +31,7 @@ You do not have to specify what the residue originally was when using the `swapa
 ## More Information
 
 UCSF Chimera can be downloaded from <https://www.cgl.ucsf.edu/chimera/>.  
+
 A user guide for their specific commands can be found at <https://www.cgl.ucsf.edu/chimera/docs/UsersGuide/framecommand.html>.
 
 Thanks for reading. -Ylok
