@@ -39,9 +39,9 @@ The input and configuration files must be saved in the current directory for the
 
 #### Final results
 
-...
+The output in the terminal will display the number of modes found (max nine) and order them according to an affinity score. You can open the results (output.pdbqt) in PyMOL and cycle through them using the movie buttons. Also open the original protein (protein.pdb) to see how the molecule fits into the protein. 
 
-You can change the size or center of the search box.
+If you don't find a conformation you want, you can change the size or location of the search box in the configuration file and run Vina again. Once you find the conformation you want, save the conformation in PyMOL as a .pdb. Then copy the lines from this .pdb into your original protein.pdb. Save this file.
 
 ## More Information
 
@@ -51,4 +51,6 @@ Autodock Vina can be found at <http://vina.scripps.edu/>
 
 For more information on the format of .pdbqt, check out <http://autodock.scripps.edu/faqs-help/faq/what-is-the-format-of-a-pdbqt-file>
 
-For this tutorial we are talking about small molecules (the size of caffeine). Bigger molecules will take longer...
+For this tutorial we are talking about small molecules (e.g. the size of caffeine). Bigger molecules, and especially those with many rotatable bonds (>32), will take longer to dock in Autodock Vina.
+
+Thanks for visiting. -Ylok
