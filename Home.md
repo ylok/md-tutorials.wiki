@@ -22,7 +22,7 @@ This wiki will walk you through how to run molecular dynamics simulations for a 
 * How do I build the model the way I want it?
 * PyMOL as a tool to extract and combine 
 * UCSF Chimera as a tool to mutate residues
-* Autodock as a tool to do molecular gymnastics
+* Autodock as a tool to fix molecules together
 * What if my protien is missing a region of amino acids?
 
 ***   
