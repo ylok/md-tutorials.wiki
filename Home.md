@@ -8,7 +8,7 @@ This wiki will walk you through how to run molecular dynamics simulations for a 
 ## Overview
 #### First, you need a computer.  
 * Cluster specifications  
-* Linux Introduction (CentOS / GNOME)  
+* Linux Introduction (CentOS, GNOME, bash)  
 
 ***  
 
