@@ -14,6 +14,7 @@ This wiki will walk you through how to run molecular dynamics simulations for a 
 
 #### Starting from scratch: initial structure  
 * How do I get a structure to build my model?
+* Visualize your molecule in PyMOL
 
 ***  
 
@@ -22,6 +23,7 @@ This wiki will walk you through how to run molecular dynamics simulations for a 
 * PyMOL as a tool to extract and combine 
 * UCSF Chimera as a tool to mutate residues
 * Autodock as a tool to do molecular gymnastics
+* What if my protien is missing a region of amino acids?
 
 ***   
 
@@ -37,13 +39,13 @@ This wiki will walk you through how to run molecular dynamics simulations for a 
 ***
 
 #### Now what?  
+* Visualize your simulation in VMD  
 * Python/pytraj  
- 
+
 ***
 
 **More Information** 
 * more bash and Linux  
-* What if my model (protien) is missing a region?
 
 ***
 
