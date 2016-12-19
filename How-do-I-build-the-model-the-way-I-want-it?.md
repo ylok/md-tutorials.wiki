@@ -21,6 +21,6 @@ Also, some programs will reformat the file in a way that leads to errors further
 ...
 
 ## Conclusion
-There are pages on this wiki for the software tools mentioned above. 
+There are pages on this wiki for using PyMOL, UCSF Chimera and Autodock to help you build your model. 
 
 Next, it's time to build some parameter files. Ylok.
