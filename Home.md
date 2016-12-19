@@ -20,7 +20,7 @@ This wiki will walk you through how to run molecular dynamics simulations for a 
 #### Build the perfect 3D model: structure editing  
 * How do I build the model the way I want it?
 * PyMOL as a tool to extract and combine 
-* Chimera as a tool to mutate residues
+* UCSF Chimera as a tool to mutate residues
 * Autodock as a tool to do molecular gymnastics
 
 ***   
