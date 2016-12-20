@@ -67,7 +67,7 @@ $ CUDA_VISIBLE_DEVICES="1" pmemd.cuda -O -i npt2.in -o npt2.out -p amber.prmtop 
 $ CUDA_VISIBLE_DEVICES="1" pmemd.cuda -O -i run.in -o run.out -p amber.prmtop -c npt2.rst -r run.rst -x run.nc -ref npt2.rst -l run.log -inf run.mdinfo
 ```
 
-Make sure all the necessary files are in the current directory. We use `CUDA_VISIBLE_DEVICES="1"` to specify what GPU we want to run each command. We also use the previous restart file as the starting coordinates of the next simulation. Furthermore, the trajectory of our system (.nc) will be recorded for all simulations except the energy minimization. The trajectory is another output file of the system, and we will use this output file in our analysis.
+Make sure all the necessary files are in the current directory. We use `CUDA_VISIBLE_DEVICES="1"` to specify what GPU we want to run each command. We also use the previous restart file as the starting coordinates in the next command. Furthermore, the trajectory of our system (.nc) will be recorded for all simulations except the energy minimization. The trajectory is another output file of the system, and we will use this output file in our analysis.
 
 #### Keeping track of your simulations
 
