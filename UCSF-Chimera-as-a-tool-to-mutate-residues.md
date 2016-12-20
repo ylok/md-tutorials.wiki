@@ -22,7 +22,7 @@ $ chimera --nogui chi.cmd > chi.log
 Make sure the shell is open in the same directory as `chi.cmd` and `protein.pdb` otherwise this command will give an error.
 
 #### Checking the results of the script file
-We can check `chi.log` to see the dialogued produced by Chimera while running our script. We can also open `mutant.pdb` in PyMOL or gedit. This file was created from `protein.pdb` and should have the following mutations:  
+We can check `chi.log` to see the dialogue produced by Chimera while running our script. We can also open `mutant.pdb` in PyMOL or gedit. This file was created from `protein.pdb` and should have the following mutations:  
 * residue 136 -> alanine
 * residue 247 -> tyrosine  
 
