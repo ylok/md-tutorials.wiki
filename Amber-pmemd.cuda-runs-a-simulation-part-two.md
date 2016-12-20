@@ -1,6 +1,6 @@
 ## Running the right simulations
 
-#### Multiple simulations
+#### Running multiple simulations
 In part one we ran an energy minimization on our system (protein, water molecules, ...), but we are not finished yet. We are going to run four more simulations, each one starting where the previous one left off.
 
 1. Energy minimization of the system (steepest decent, conjugate gradient algorithms)
