@@ -30,7 +30,7 @@ Make sure `tleap.in` and `protein.pdb` are in the current directory.
 
 #### Missing parameters on the ligand
 
-If the ligand is missing parameters you can use the Amber programs `antechamber` and/or `parmchk2` to generate them. For more information on `antechamber` and `parmchk2`, see sections 15 - 15.2 "Antechamber and GAFF" (pages 270-277) of the Amber 16 Reference Manual.  
+If the ligand is missing parameters you can use the Amber programs `antechamber` and/or `parmchk2` to generate them. For more information on these programs, read sections 15 - 15.2 "Antechamber and GAFF" (pages 270-277) of the Amber 16 Reference Manual.  
 <http://ambermd.org/doc12/Amber16.pdf>
 
 ## Conclusion and More Information
