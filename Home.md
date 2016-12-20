@@ -1,55 +1,38 @@
 ## mdmm-tutorials wiki
 Welcome to the mdmm-tutorials wiki! 
 
-This wiki will walk you through how to run molecular dynamics simulations for a protein specifically.
+This wiki will walk you through how to run molecular dynamics simulations for a protein using Amber 16. It will also introduce some molecular visualization techniques and Linux. Note that this wiki is currently under construction. Pages with strikethroughs (e.g. ~~Title of page~~) indicate what is still to come.
 
-**Note:** This wiki is currently under construction.
-
+Thanks for viewing. Ylok.
+-Quinton Colwell
+***
 ## Overview
 #### First, you need a computer.  
 * Cluster specifications  
 * Linux Introduction (CentOS, GNOME, bash)  
 * Introduction to Amber 16
 
-***  
-
 #### Starting from scratch: initial structure  
 * How do I get a structure to build my model?
-* Visualize your molecule in PyMOL
-
-***  
+* ~~Visualize your molecule in PyMOL~~
 
 #### Build the perfect 3D model: structure editing  
 * How do I build the model the way I want it?
-* PyMOL as a tool to extract and combine 
+* PyMOL as a tool to extract and combine
 * UCSF Chimera as a tool to mutate residues
 * Autodock as a tool to fix molecules together
-* What if my protien is missing a region of amino acids?
+* ~~What if my protien is missing a region of amino acids?~~
 
-***   
-
-#### More than just balls and sticks: generating parameters  
+#### More than just a 3D representation: generating parameters  
 * What are parameters?
-* Amber Part 1: LEaP   
-
-***
+* Amber tleap generates input files for a simulation  
 
 #### Ready to go? Let's roll: running a simulation  
-* Amber Part 2: pmemd.cuda  
-
-***
+* ~~Amber pmemd.cuda runs the simulation~~
 
 #### Now what?  
-* Visualize your simulation in VMD  
-* Python/pytraj  
-
-***
+* ~~Visualize your simulation as a movie in VMD~~  
+* ~~Python/pytraj~~  
 
 **More Information** 
-* more bash and Linux  
-
-***
-
-## Conclusion
-
-Thanks for viewing. Ylok.
+* ~~more bash and Linux~~ 
