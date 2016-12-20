@@ -11,34 +11,32 @@ In part one we ran an energy minimization on our system (protein, water molecule
 
 Under the Code section of this repository you can find the input files for each simulation including the energy minimization. These input files have more tags in them than in `emin.in`.
 ```
-No specific input file
+File name: npt1.in
 ----------------------
  &cntrl
   imin=0,
-  ncyc=1000,
-  maxcyc=10000, 
 
-  irest=0, 
-  ntx=1,
-  ntwprt=0,
-  ntpr=500,
-  ntwr=500,
-  ntwx=500,
+  irest=1,
+  ntx=5,
+  ntwprt=0,  
+  ntpr=2000,
+  ntwr=2000,
+  ntwx=2000, 
   ioutfm=1,
   iwrap=1,
   ntf=2,
 
   cut=9,
   ntc=2,
-  ntb=1,
+  ntb=2,
   ntr=1,
   restraintmask='(:1-468@CA,C,N)',
-  restraint_wt=4.0,
+  restraint_wt=3,
 
-  ntt=3,
+  ntt=3, 
   gamma_ln=5,
-  tempi =0.0,
-  temp0=310.0, 
+  tempi=0.0,
+  temp0=310.0,
   ig=-1,
 
   ntp=1,
@@ -49,15 +47,8 @@ No specific input file
   nstlim=500000,
   dt=0.002, 
 
-  nmropt = 1,
-
+  nmropt=0,
  &end
- &wt TYPE='TEMP0',
-  istep1=0,
-  istep2=500000,
-  value1=0.0,
-  value2=310.0, /
- &wt TYPE='END' /
 ```
 
 #### pmemd.cuda commands
