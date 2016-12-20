@@ -9,6 +9,7 @@ This wiki will walk you through how to run molecular dynamics simulations for a 
 #### First, you need a computer.  
 * Cluster specifications  
 * Linux Introduction (CentOS, GNOME, bash)  
+* Introduction to Amber 16
 
 ***  
 
@@ -29,11 +30,11 @@ This wiki will walk you through how to run molecular dynamics simulations for a 
 
 #### More than just balls and sticks: generating parameters  
 * What are parameters?
+* Amber Part 1: LEaP   
 
 ***
 
 #### Ready to go? Let's roll: running a simulation  
-* Amber Part 1: LEaP   
 * Amber Part 2: pmemd.cuda  
 
 ***
