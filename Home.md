@@ -28,7 +28,8 @@ Thanks for viewing. Ylok.
 
 #### Ready to go? Let's roll: running a simulation  
 * How does molecular dynamics work?
-* ~~Amber pmemd.cuda runs the simulation~~
+* Amber pmemd.cuda runs a simulation part one
+* ~~Amber pmemd.cuda runs a simulation part two~~
 
 #### Now what?  
 * ~~Visualize your simulation as a movie in VMD~~  
