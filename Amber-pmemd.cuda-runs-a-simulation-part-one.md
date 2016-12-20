@@ -1,7 +1,7 @@
 ## How to execute pmemd.cuda
 #### Overview
 
-The first step to running a simulation is making a configuration file that will dictate how the molecular dynamic algorithm runs. Then we run the simulation on a set of input files (.prmtop and .inpcrd). We will also specify what GPU we want to run the simulation. 
+The first step to running a simulation is making a configuration file that will dictate how the molecular dynamic algorithm runs. Then we run the simulation on a set of input files (.prmtop and .inpcrd). 
 
 #### Making a configuration file
 Your first control file may look something like this:
