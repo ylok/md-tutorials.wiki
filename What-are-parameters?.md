@@ -9,6 +9,8 @@ For our molecular dynamics simulations we are going to use the following force f
 * gaff2, a generalized force field for ligands  
 * tip3p, a force field for a specific model of water molecules
 
+The gaff2 force field may be missing parameters for your specific ligand. If this happens, you can use the Amber programs `antechamber` and/or `parmchk2` to generate them. More information in the section on `tleap`.
+
 ## More information
 
 For more information on parameter files, read section 14.1 "Understanding Amber parameter files" (pages 234-242) in the Amber 16 Reference Manual. <http://ambermd.org/doc12/Amber16.pdf>
@@ -17,3 +19,6 @@ For more information about the ff14SB force field and Amber force fields in gene
 
 Note about partial charges from page 241 of the Amber 16 Reference Manual:
 > For Amber force fields, partial charges do not appear in parameter files. For proteins and nucleic acid force fields that use fragment (residue) libraries, partial charges are pre-defined and have been computed from electrostatic-potential fitting of high-level _an initio_ QM. They are automatically assigned by tools like _tleap_
+
+
+Thanks for viewing. -Ylok
