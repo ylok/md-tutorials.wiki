@@ -1,7 +1,7 @@
 ## Running the right simulations
 
 #### Running multiple simulations
-In part one we ran an energy minimization on our system (protein, water molecules, ...), but we are not finished yet. We are going to run four more simulations, each one starting where the previous one left off.
+In part one we ran an energy minimization on our system (protein, water molecules, ...), but we are not finished yet. We are going to run four more simulations, each one starting where the previous one left off. The total five simulations are the following:
 
 1. Energy minimization of the system (steepest decent, conjugate gradient algorithms)
 2. Canonical ensemble (NVT) simulation with restraints on protein movement
@@ -9,7 +9,7 @@ In part one we ran an energy minimization on our system (protein, water molecule
 4. Isothermal-isobaric ensemble (NPT) simulation with no restraints (buffer, refining)
 5. Isothermal-isobaric ensemble (NPT) simulation with no restraints
 
-Simulation four, while it looks identical to simulation five, acts as a "buffer" per se for it. The idea is any impending movement from simulation three or any movement that is caused by the transition from three to four works its way out of the system before simulation five is reached. Simulation five is what is used in research and analysis of the system.
+Simulation five is what is used in research and analysis of the system.
 
 #### Configuration files for each simulation
 
@@ -77,7 +77,7 @@ To see how far along the simulation is, run the following command in the bash sh
 ```
 $ tail -f run.out
 ```
-This file will be continually updated by the simulation and will display how many steps the simulation has gone through thus far.
+This file will be continually updated by the simulation and will display how many steps the simulation has gone through thus far. If the simulation is stopped prematurely for some reason (e.g. accidentally shut-down the computer while a simulation was still running), you can restart the simulation from where it left off using the restart file instead of from the last simulation. In this case, however, you will need to append, not overwrite, output files. 
 
 ## Conclusion and More Information
 For more information on the tags/information in the configuration file, see sections 18.3-18.8 (pages 306-329) in the Amber 16 Reference Manual. <http://ambermd.org/doc12/Amber16.pdf>
