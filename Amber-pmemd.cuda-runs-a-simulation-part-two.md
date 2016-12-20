@@ -60,14 +60,14 @@ File name: npt1.in
 Run the following commands as shown below in the bash shell.
 
 ```
-$ CUDA_VISIBLE_DEVICES="3" pmemd.cuda -O -i emin.in -o emin.out -p amber.prmtop -c amber.inpcrd -r emin.rst -ref amber.inpcrd -l emin.log -inf emin.mdinfo
-$ CUDA_VISIBLE_DEVICES="3" pmemd.cuda -O -i nvt.in -o nvt.out -p amber.prmtop -c emin.rst -r nvt.rst -x nvt.nc -ref emin.rst -l nvt.log -inf nvt.mdinfo
-$ CUDA_VISIBLE_DEVICES="3" pmemd.cuda -O -i npt1.in -o npt1.out -p amber.prmtop -c nvt.rst -r npt1.rst -x npt1.nc -ref nvt.rst -l npt1.log -inf npt1.mdinfo
-$ CUDA_VISIBLE_DEVICES="3" pmemd.cuda -O -i npt2.in -o npt2.out -p amber.prmtop -c npt1.rst -r npt2.rst -x npt2.nc -ref npt1.rst -l npt2.log -inf npt2.mdinfo
-$ CUDA_VISIBLE_DEVICES="3" pmemd.cuda -O -i run.in -o run.out -p amber.prmtop -c npt2.rst -r run.rst -x run.nc -ref npt2.rst -l run.log -inf run.mdinfo
+$ CUDA_VISIBLE_DEVICES="1" pmemd.cuda -O -i emin.in -o emin.out -p amber.prmtop -c amber.inpcrd -r emin.rst -ref amber.inpcrd -l emin.log -inf emin.mdinfo
+$ CUDA_VISIBLE_DEVICES="1" pmemd.cuda -O -i nvt.in -o nvt.out -p amber.prmtop -c emin.rst -r nvt.rst -x nvt.nc -ref emin.rst -l nvt.log -inf nvt.mdinfo
+$ CUDA_VISIBLE_DEVICES="1" pmemd.cuda -O -i npt1.in -o npt1.out -p amber.prmtop -c nvt.rst -r npt1.rst -x npt1.nc -ref nvt.rst -l npt1.log -inf npt1.mdinfo
+$ CUDA_VISIBLE_DEVICES="1" pmemd.cuda -O -i npt2.in -o npt2.out -p amber.prmtop -c npt1.rst -r npt2.rst -x npt2.nc -ref npt1.rst -l npt2.log -inf npt2.mdinfo
+$ CUDA_VISIBLE_DEVICES="1" pmemd.cuda -O -i run.in -o run.out -p amber.prmtop -c npt2.rst -r run.rst -x run.nc -ref npt2.rst -l run.log -inf run.mdinfo
 ```
 
-Make sure all the necessary files are in the current directory. We use `CUDA_VISIBLE_DEVICES`="1" to specify what GPU we want to run each command. We also use the previous restart file as the starting coordinates of the next simulation. Furthermore, the trajectory of our system (.nc) will be recorded for all simulations except the energy minimization. The trajectory is another output file of the system, and we will use this output file in our analysis.
+Make sure all the necessary files are in the current directory. We use `CUDA_VISIBLE_DEVICES="1"` to specify what GPU we want to run each command. We also use the previous restart file as the starting coordinates of the next simulation. Furthermore, the trajectory of our system (.nc) will be recorded for all simulations except the energy minimization. The trajectory is another output file of the system, and we will use this output file in our analysis.
 
 #### Keeping track of your simulations
 
