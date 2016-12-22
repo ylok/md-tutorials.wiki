@@ -70,3 +70,5 @@ For more information on pytraj, check out the following pages:
 Github: <https://github.com/Amber-MD/pytraj>  
 Webpage: <http://amber-md.github.io/pytraj/latest/index.html> - Check out their tutorials.  
 API: <http://amber-md.github.io/pytraj/latest/_api/pytraj.html>  - Note that the function 'superpose' is defined in the class, not the function, section of the API.
+
+Thanks for viewing. -Ylok
