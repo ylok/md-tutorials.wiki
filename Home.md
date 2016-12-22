@@ -27,13 +27,11 @@ Thanks for viewing. Ylok.
 
 #### Ready to go? Let's roll: running a simulation  
 * How does molecular dynamics work?
-* Amber pmemd.cuda runs a simulation part one
-* Amber pmemd.cuda runs a simulation part two
+* Amber pmemd.cuda runs a simulation
+* Running five simulations for each model with Amber pmemd.cuda
+* More comments while running Amber pmemd.cuda
 
 #### Now what?  
 * Visualize your simulation as a movie in VMD  
 * Using python and the pytraj module to edit your simulation files
 * Calculate and graph RMSD and RMSF in python using pytraj and matplotlib
-
-**More Information** 
-* ~~more bash and Linux~~ 
