@@ -13,7 +13,7 @@ Other components include a 128 GB SSD for the operating system, 64 GB of RAM (4x
 **Graphical User Interface** GNOME  
 **Browser** Firefox  
 **Molecular Dynamics/Modelling Software**  
-PyMOL, Chimera, Autodock, Autodock Vina, Amber 16, VMD, Python 2.7 (Anaconda distribution)
+PyMOL, Chimera, Autodock, Autodock Vina, Amber 16, VMD, Python 2.7 (Anaconda distribution), pytraj module for python
 
 ## Notes about the system
 
