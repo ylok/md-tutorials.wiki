@@ -20,7 +20,6 @@ Thanks for viewing. Ylok.
 * PyMOL as a tool to extract and combine
 * UCSF Chimera as a tool to mutate residues
 * Autodock as a tool to fix molecules together
-* ~~What if my protien is missing a region of amino acids?~~
 
 #### More than just a 3D representation: generating parameters  
 * What are parameters?
@@ -32,8 +31,9 @@ Thanks for viewing. Ylok.
 * Amber pmemd.cuda runs a simulation part two
 
 #### Now what?  
-* ~~Visualize your simulation as a movie in VMD~~  
-* ~~Python/pytraj~~  
+* Visualize your simulation as a movie in VMD  
+* Using python and the pytraj module to edit your simulation files
+* Calculate and graph RMSD and RMSF in python using pytraj and matplotlib
 
 **More Information** 
 * ~~more bash and Linux~~ 
