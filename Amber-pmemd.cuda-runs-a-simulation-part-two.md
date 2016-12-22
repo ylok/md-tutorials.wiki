@@ -1,4 +1,4 @@
-## Running the right simulations
+## Running simulations that match theory
 
 #### Running multiple simulations
 In part one we ran an energy minimization on our system (protein, water molecules, ...), but we are not finished yet. We are going to run four more simulations, each one starting where the previous one left off. The total five simulations are the following:
@@ -12,8 +12,7 @@ In part one we ran an energy minimization on our system (protein, water molecule
 Simulation five is what is used in research and analysis of the system.
 
 #### Configuration files for each simulation
-
-Under the Code section of this repository you can find the configuration files for each simulation including `emin.in`. The other four files have more tags in them than in `emin.in`. I've outlined one of those files below.
+The configuration files for simulations two to five have more tags in them then mentioned in part one. I've outlined the tags of one of the configuration files below. Find all five configuration files in the Code section of this repository
 ```
 File name: npt1.in
 ----------------------
@@ -60,24 +59,13 @@ File name: npt1.in
 Run the following commands as shown below in the bash shell.
 
 ```
-$ CUDA_VISIBLE_DEVICES="1" pmemd.cuda -O -i emin.in -o emin.out -p amber.prmtop -c amber.inpcrd -r emin.rst -ref amber.inpcrd -l emin.log -inf emin.mdinfo
-$ CUDA_VISIBLE_DEVICES="1" pmemd.cuda -O -i nvt.in -o nvt.out -p amber.prmtop -c emin.rst -r nvt.rst -x nvt.nc -ref emin.rst -l nvt.log -inf nvt.mdinfo
-$ CUDA_VISIBLE_DEVICES="1" pmemd.cuda -O -i npt1.in -o npt1.out -p amber.prmtop -c nvt.rst -r npt1.rst -x npt1.nc -ref nvt.rst -l npt1.log -inf npt1.mdinfo
-$ CUDA_VISIBLE_DEVICES="1" pmemd.cuda -O -i npt2.in -o npt2.out -p amber.prmtop -c npt1.rst -r npt2.rst -x npt2.nc -ref npt1.rst -l npt2.log -inf npt2.mdinfo
-$ CUDA_VISIBLE_DEVICES="1" pmemd.cuda -O -i run.in -o run.out -p amber.prmtop -c npt2.rst -r run.rst -x run.nc -ref npt2.rst -l run.log -inf run.mdinfo
+$ pmemd.cuda -O -i emin.in -o emin.out -p amber.prmtop -c amber.inpcrd -r emin.rst -ref amber.inpcrd -l emin.log -inf emin.mdinfo
+$ pmemd.cuda -O -i nvt.in -o nvt.out -p amber.prmtop -c emin.rst -r nvt.rst -x nvt.nc -ref emin.rst -l nvt.log -inf nvt.mdinfo
+$ pmemd.cuda -O -i npt1.in -o npt1.out -p amber.prmtop -c nvt.rst -r npt1.rst -x npt1.nc -ref nvt.rst -l npt1.log -inf npt1.mdinfo
+$ pmemd.cuda -O -i npt2.in -o npt2.out -p amber.prmtop -c npt1.rst -r npt2.rst -x npt2.nc -ref npt1.rst -l npt2.log -inf npt2.mdinfo
+$ pmemd.cuda -O -i run.in -o run.out -p amber.prmtop -c npt2.rst -r run.rst -x run.nc -ref npt2.rst -l run.log -inf run.mdinfo
 ```
-
-Make sure all the necessary files are in the current directory. We use `CUDA_VISIBLE_DEVICES="1"` to specify what GPU we want to run each command. We also use the previous restart file as the starting coordinates in the next command. Furthermore, the trajectory of our system (.nc) will be recorded for all simulations except the energy minimization. The trajectory is another output file of the system, and we will use this output file in our analysis.
-
-#### Keeping track of your simulations
-
-The first four simulations will take about an hour to complete. At 100 ns, the fifth simulation will take a little over 30 hours to finish on this machine for a large protein (500 residues). 
-
-To see how far along the simulation is, run the following command in the bash shell:
-```
-$ tail -f run.out
-```
-This file will be continually updated by the simulation and will display how many steps the simulation has gone through thus far. If the simulation is stopped prematurely for some reason (e.g. accidentally shut-down the computer while a simulation was still running), you can restart the simulation from where it left off using the restart file instead of from the last simulation. In this case, however, you will need to append, not overwrite, output files. 
+Make sure all the necessary files are in the current directory. Run each command only after the previous one has finished. We also use the previous restart file as the starting coordinates in the next command. Furthermore, the trajectory of our system (.nc) will be recorded for all simulations except the energy minimization. 
 
 ## Conclusion and More Information
 For more information on the tags/information in the configuration file, see sections 18.3-18.8 (pages 306-329) in the Amber 16 Reference Manual. <http://ambermd.org/doc12/Amber16.pdf>
@@ -87,4 +75,3 @@ For more information on energy minimization algorithms (steepest descent, conjug
 For more information on the canonical ensemble (NVT), see <https://en.wikipedia.org/wiki/Canonical_ensemble>.
 
 For more information on the isothermal-isobaric ensemble (NPT), see <https://en.wikipedia.org/wiki/Isothermal%E2%80%93isobaric_ensemble>.
-
