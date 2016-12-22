@@ -46,7 +46,7 @@ Here every 25th frame from a simulation is taken and the images are superpositio
 >>> sim = pt.iterload("file.nc",top="file.prmtop")   <- Loads in our simulation ('sim')
 >>> sim                                              <- Displays some information about 'sim'
 >>> subset = sim[0:-1:25]                            <- Takes every 25th frame from 'sim' and saves the result as 'subset'. This code is another example of python list-splicing notation
->>> subset = subset.superpose(mask="@CA,C,N")        <- Superpositions the frames in 'subset' according to alphac-carbons, carbonyl carbons, and nitrogens. This code is another example of Amber masks. 
+>>> subset = subset.superpose(mask="@CA,C,N")        <- Superpositions the frames in 'subset' to the first frame (default) according to alphac-carbons, carbonyl carbons, and nitrogens. This code is another example of Amber masks. 
 >>> subset.save(filename="edited.nc")                <- Saves 'subset' 
 ```
 
@@ -61,16 +61,28 @@ This code removes solvent molecules (water, sodium and chloride ions) from a par
 Modifying parameter files is necessary to view simulations in VMD when the number of atoms in a simulation has been modified after the creation of the original parameter file. This can be the case when the `ntwprt` tag is used in a configuration file for pmemd.cuda, or when atoms and residues have been stripped from the simulation using pytraj like in the examples above.
 
 #### RMSD, RMSF, and graphing them in matplotlib
-With pytraj we can calculate certain statistics about our simulation
+With pytraj we can rather easily calculate certain statistics about our simulation such as the root-mean-square deviation (RMSD) of the backbone atoms of our simulation over time or the root-mean-square fluctuation (RMSF) of the backbone atoms in our simulation.
 ```
 >>> ...
 >>> rmsd_values=pt.rmsd(sim,mask="@CA,C,N")
 >>> rmsf_values=pt.rmsf(sim,mask="@CA,C,N")
 >>> ...
 ```
+We can then use the matplotlib module (included in the Anaconda distribution of Python 2.7), and specifically pyplot, to graph our results. See <http://amber-md.github.io/pytraj/latest/tutorials/rmsf.html> for a full example of calculating and graphing the RMSF values of a simulation.
 
 ## Conclusion and More Information
 
-For more information on Amber masking 
-For more information on list splitting in python, 
-http://stackoverflow.com/questions/509211/explain-pythons-slice-notation. 
+For more information on Amber masking, see Section 20.1 "Amber Masks" (pages 371-374) in the Amber 16 Reference Manual <http://ambermd.org/doc12/Amber16.pdf>
+
+For more information on list splitting in python, see http://stackoverflow.com/questions/509211/explain-pythons-slice-notation. 
+
+For more information on pytraj, check out the following pages:  
+Github: <https://github.com/Amber-MD/pytraj>  
+Webpage: <http://amber-md.github.io/pytraj/latest/index.html> - Check out their tutorials.  
+API: <http://amber-md.github.io/pytraj/latest/_api/pytraj.html>  - Note that the function 'superpose' is defined in the class, not the function, section of the API.
+
+For more information on matplotlib and pyplot, check out the following pages:  
+Github: <https://github.com/matplotlib/matplotlib>  
+Website: <http://matplotlib.org/index.html> - check out the 'docs' tab for links to a user guide, inside of which is a pyplot tutorial.  
+Plotting commands summary: <http://matplotlib.org/api/pyplot_summary.html>  
+Plotting API: <http://matplotlib.org/api/pyplot_api.html>  
