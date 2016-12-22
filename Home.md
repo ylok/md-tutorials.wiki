@@ -13,7 +13,7 @@ Thanks for viewing. Ylok.
 
 #### Starting from scratch: initial structure  
 * How do I get a structure to build my model?
-* ~~Visualize your molecule in PyMOL~~
+* Visualize your molecule in PyMOL
 
 #### Build the perfect 3D model: structure editing  
 * How do I build the model the way I want it?
