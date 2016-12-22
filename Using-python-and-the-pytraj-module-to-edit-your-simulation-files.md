@@ -17,7 +17,7 @@ All items inside the pytraj module can now be accessed with the shortened 'pt' a
 >>> pt.function()     <- use a generic function() in pytraj
 ```
 
-## Pytraj examples
+## Pytraj examples of editting simulation files
 #### Shortening a simulation file
 This snippet of code cuts the first 1000 frames from a simulation and saves the result.
 ```
@@ -60,16 +60,6 @@ This code removes solvent molecules (water, sodium and chloride ions) from a par
 ```
 Modifying parameter files is necessary to view simulations in VMD when the number of atoms in a simulation has been modified after the creation of the original parameter file. This can be the case when the `ntwprt` tag is used in a configuration file for pmemd.cuda, or when atoms and residues have been stripped from the simulation using pytraj like in the examples above.
 
-#### RMSD, RMSF, and graphing them in matplotlib
-With pytraj we can rather easily calculate certain statistics about our simulation such as the root-mean-square deviation (RMSD) of the backbone atoms of our simulation over time or the root-mean-square fluctuation (RMSF) of the backbone atoms in our simulation.
-```
->>> ...
->>> rmsd_values=pt.rmsd(sim,mask="@CA,C,N")    <- Calculates RMSD values of backbone atoms in 'sim'
->>> rmsf_values=pt.rmsf(sim,mask="@CA,C,N")    <- Calculates RMSF values of backbone atoms in 'sim'
->>> ...
-```
-We can then use the matplotlib module (included in the Anaconda distribution of Python 2.7), and specifically pyplot, to graph our results. See <http://amber-md.github.io/pytraj/latest/tutorials/rmsf.html> for a full example of calculating and graphing the RMSF values of a simulation.
-
 ## Conclusion and More Information
 
 For more information on Amber masks, see Section 20.1 "Amber Masks" (pages 371-374) in the Amber 16 Reference Manual <http://ambermd.org/doc12/Amber16.pdf>
@@ -80,9 +70,3 @@ For more information on pytraj, check out the following pages:
 Github: <https://github.com/Amber-MD/pytraj>  
 Webpage: <http://amber-md.github.io/pytraj/latest/index.html> - Check out their tutorials.  
 API: <http://amber-md.github.io/pytraj/latest/_api/pytraj.html>  - Note that the function 'superpose' is defined in the class, not the function, section of the API.
-
-For more information on matplotlib and pyplot, check out the following pages:  
-Github: <https://github.com/matplotlib/matplotlib>  
-Website: <http://matplotlib.org/index.html> - check out the 'docs' tab for links to a user guide, inside of which is a pyplot tutorial.  
-Plotting commands summary: <http://matplotlib.org/api/pyplot_summary.html>  
-Plotting API: <http://matplotlib.org/api/pyplot_api.html>  
