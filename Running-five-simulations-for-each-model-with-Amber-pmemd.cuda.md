@@ -1,7 +1,6 @@
 ## Running simulations that match theory
-
 #### Running multiple simulations
-In part one we ran an energy minimization on our system (protein, water molecules, ...), but we are not finished yet. We are going to run four more simulations, each one starting where the previous one left off. The total five simulations are the following:
+In "Amber pmemd.cuda runs a simulation" we ran an energy minimization on our system (protein, water molecules, ...), but we are not finished yet. We are going to run four more simulations, each one starting where the previous one left off. The total five simulations are the following:
 
 1. Energy minimization of the system (steepest decent, conjugate gradient algorithms)
 2. Canonical ensemble (NVT) simulation with restraints on protein movement
@@ -56,7 +55,7 @@ File name: npt1.in
 
 #### pmemd.cuda commands to run all five simulations
 
-Run the following commands as shown below in the bash shell.
+The `pmemd.cuda` commands for each simulation mentioned above are listed here:
 
 ```
 $ pmemd.cuda -O -i emin.in -o emin.out -p amber.prmtop -c amber.inpcrd -r emin.rst -ref amber.inpcrd -l emin.log -inf emin.mdinfo
@@ -65,7 +64,7 @@ $ pmemd.cuda -O -i npt1.in -o npt1.out -p amber.prmtop -c nvt.rst -r npt1.rst -x
 $ pmemd.cuda -O -i npt2.in -o npt2.out -p amber.prmtop -c npt1.rst -r npt2.rst -x npt2.nc -ref npt1.rst -l npt2.log -inf npt2.mdinfo
 $ pmemd.cuda -O -i run.in -o run.out -p amber.prmtop -c npt2.rst -r run.rst -x run.nc -ref npt2.rst -l run.log -inf run.mdinfo
 ```
-Make sure all the necessary files are in the current directory. Run each command only after the previous one has finished. We also use the previous restart file as the starting coordinates in the next command. Furthermore, the trajectory of our system (.nc) will be recorded for all simulations except the energy minimization. 
+When running a simulation, make sure all the necessary files are in the current directory. Run each command only after the previous one has finished. Notice how the previous restart file as the starting coordinates in the next command. Furthermore, the trajectory of our system (.nc) will be recorded for all simulations except the energy minimization. 
 
 ## Conclusion and More Information
 For more information on the tags/information in the configuration file, see sections 18.3-18.8 (pages 306-329) in the Amber 16 Reference Manual. <http://ambermd.org/doc12/Amber16.pdf>
