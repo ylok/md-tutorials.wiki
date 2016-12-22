@@ -1,11 +1,12 @@
 ## Getting started
 
+#### The boot process
 Hit the power button to turn on the computer. At different stages in the boot process you will be able to enter into the BIOS or change the kernel (i.e. OS) to a previous version. Eventually you will reach the login screen and be able to enter into the desktop.
 
-The desktop has a tool-bar (similar to MacBooks/macOS). If you click on 'Activities' in the top-left corner of the screen you can see all the windows open on the current desktop. Also from this elevated view you can view more of your applications, look at notifications, and manage your desktops. The time/date and the shutdown button can be found on the top bar as well.
+#### Navigating the OS and GUI shell
+The desktop has a tool-bar similar to that found in MacBooks/macOS. If you click on 'Activities' in the top-left corner of the screen you can see all the windows open on the current desktop. Also from this elevated view you can view more of your applications, look at notifications, and manage your desktops. Use the keyboard shortcut Ctrl+Alt+Up/Down-Arrow to shift between desktops. The time/date and the shutdown button can be found on the top bar as well.
 
-**Note:** Ctrl+Alt+Up/Down-Arrow shifts between desktops.
-
+#### Applications
 Some key applications you may want to download and/or put on your toolbar are:
 * **Firefox** to browse the web
 * **Files** to view your files
@@ -13,51 +14,54 @@ Some key applications you may want to download and/or put on your toolbar are:
 * **Utilities Manager** to monitor your computer
 * **Terminal** to run commands and scripts
 
-## Terminal: bash shell
-
-#### What is it
-The terminal application is another way for you to interact with the operating system apart from the graphical user interface. You can manipulate files, execute programs, check hardware sensors or network connections, and the list goes on. It is only text-based, but don't let that deter you. With practice you'll become more comfortable. 
-
-There are different types of shells (or programming languages) that can be run inside the terminal. The default shell on our computer, and the one we will be talking about for this tutorial, is bash. Try some of the commands below to see what they can do.
+## The terminal and bash shell
+#### What is it?
+The terminal application is another way for you to interact with the operating system apart from the graphical user interface. It is text-based and allows you to manipulate files, execute programs, check hardware sensors or network connections, and a host of other things. There are different types of shells (or programming languages) that can be run inside the terminal. The default shell on our computer, and the one we will be talking about for this tutorial, is bash. Try some of the commands below to see what they can do.
 
 #### Checking temperatures and processes
+Use these commands to check important system information, such as temperatures of components and what processes are currently running. Hold the keys 'Ctrl + C' to end a command that is running in the terminal.
 ```
-$ sensors
-$ nvidia-smi
-$ watch -n3 sensors
-$ watch -n4 'sensors && nvidia-smi'
-$ top
+$ sensors                              <- displays temperatures of the CPU
+$ nvidia-smi                           <- displays temperatures and other information of the GPUs
+$ watch -n3 sensors                    <- Every three seconds, displays temperatures of the CPU
+$ watch -n4 'sensors && nvidia-smi'    <- Every four seconds, displays temperatures and other information of the CPU and the GPUs
+$ top                                  <- Every couple of seconds, displays the processes currently running on the machine
 ```
-Commands like `sensors` and `nvidia-smi` allow you to view the temperatures of the CPU or GPUs. By adding `watch -nX` to the beginning of the command, the temperatures and other information will be updated every X seconds. The `top` command shows a list of the current processes and automatically updates every few seconds. Hold the keys 'Ctrl + C' to end a command that is running in the terminal.
 
-#### Maneuvering through the file-system 
+#### Maneuvering through the file system 
+These commands allow you to navigate through the file system and change the current directory of the shell. 
 ```
-$ ls
-$ ll
-$ ls -trl
-$ cd <relative-path>
-$ cd /<absolute-path>
-$ cd ~
-$ cd ..
+$ ls             <- Displays the contents of the current directory
+$ ll             <- Displays the contents of the current directory (more detail)
+$ ls -trl        <- Displays the contents of the current directory (more detail). This code is an example of using options with a command.
+$ echo $PWD      <- Outputs the current directory path
+$ cd ~           <- Changes the current directory to the home directory of the user
+$ cd ..          <- Changes the current directory to the parent directory of the current directory
+$ cd foo         <- Changes to a folder named 'foo' inside the current directory. This code is an example of using 'cd' with a relative path
+$ cd /foo        <- Changes to a folder named 'foo' located in the root ('/') directory. This code is an example of using 'cd' with an absolute path
+$ cd .           <- '.' represents the current directory. Therefore this command changes to the current directory.
 ```
-Commands like `ls` and `ll` display the contents of the directory where the shell is currently located. The `-trl` after `ls` are called options, and they can be used to modify the behavior of a specific command. `cd` allows you to change the directory you are in. You can use a relative or absolute path to move around, as well as special keywords such as `~` (the user's home directory) or `..` (the parent directory of the current one). `.` represents the current directory the terminal is occupying. `.`/`~`/`..` can be combined in a relative or absolute path. 
 
 #### Running programs
+Programs and scripts can be executed from the command line, as shown below.
 ```
-$ gedit
-$ nvidia-settings
-$ pymol
-$ vmd
-$ gnuplot
-$ python
-$ R
-$ nano
-$ vim
-$ man <command>
+$ gedit              <- Opens gedit 
+$ pymol              <- Opens PyMOL
+$ vmd                <- Opens VMD
+$ nvidia-settings    <- Opens Nvidia-settings application. More information about the GPUs can be viewed here
+$ python             <- Opens python interpreter
+$ nano               <- Opens nano, a text editor that runs inside the shell
+$ vim                <- Opens vim, another text editor that runs inside the shell
+$ man ls             <- Displays the documentation for ls  
+$ ./run_simulation   <- Executes a script titled 'run_simulation'. 
 ```
-Different programs such as gedit or the python interpreter can be opened from the terminal with their own command. Programs you download can too be accessed this way, with some finagling. While `gedit` is a text-editor with a GUI, both `nano` and `vim` are text-editors that run inside the terminal. `man` acts like a manual and will display the documentation for a given command. For example, `man ls` and you can look up the effects of the different options mentioned earlier.
 
-#### Conclusion and why you should (or should not) learn bash.
-The terminal is a powerful tool that can increase your efficiency when doing molecular dynamics/modeling tasks. It is also deceptive. While it is necessary to understand how bash/the terminal works for these tutorials, a superficial knowledge will do. Knowing how to check temperatures, change directories, and run programs (all explained here) are all you will need to run your own simulations.
+#### Why you should (or should not) learn bash.
+The terminal is a powerful tool that can increase your efficiency when doing molecular dynamics/modeling tasks. It is also deceptive. While it is necessary to understand how bash/the terminal works for these tutorials, a superficial knowledge will do. Knowing how to check temperatures, change directories, and run programs, all of which are explained here, are all you will need to run your own simulations. 
 
-That said, the more comfortable you are with the terminal (and Linux in general), the easier it will be to fix errors when they pop up and take care of your system. For information on bash, including answers to questions such as how to know what shell you're running and what is the difference between an absolute and relative path, see "More Information" on the Home page.
+That said, the more comfortable you are with the terminal and Linux, the easier it will be to fix syntactical and other errors when they pop up and overall take care of your system. 
+
+## Conclusion and more information
+For a more in-depth tutorial to bash, check out <http://www.tldp.org/LDP/Bash-Beginners-Guide/html/> 
+
+Thanks for reading. -Ylok.
