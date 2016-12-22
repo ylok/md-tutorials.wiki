@@ -1,5 +1,4 @@
 ## Getting started 
-
 #### Opening the python interpreter 
 
 To open the python interpreter, open a bash-shell and run the following command:
@@ -9,7 +8,6 @@ $ python     <- opens python interpetor
 Instead of using bash commands in this shell, you can now use python commands. To exit the interpreter and return back to the bash shell, use the `quit()` command.
 
 #### Importing pytraj
-
 Once inside the python interpreter, you can import the pytraj module into your session using the following command:
 ```
 >>> import pytraj as pt     <- imports pytraj into the interpreter with name 'pt'
@@ -19,13 +17,58 @@ All items inside the pytraj module can now be accessed with the shortened 'pt' a
 >>> pt.function()     <- use a generic function() in pytraj
 ```
 
-## Introduction to Pytraj
+## Pytraj examples
+#### Modifying simulation files
+This snippet of code cuts the first 1000 frames from a simulation and saves the result.
+```
+>>> sim = pt.iterload("file.nc",top="file.prmtop")   <- Loads in our simulation ('sim')
+>>> sim                                              <- Displays some information about 'sim'
+>>> subset = sim[1000:]                              <- Takes every frame after the first 1000 from 'sim' and assigns to 'subset' (an example of python list-splicing notation)
+>>> sim.n_frames                                     <- Displays the number of frames in 'sim'
+>>> subset.n_frames                                  <- Displays the number of frames in 'subset'
+>>> subset.save(filename="edited.nc")                <- Saves 'subset' 
+```
+This code cuts all the solvent molecules/residues (water, sodium and chloride ions) from a simulation and saves the result.
+```
+>>> sim = pt.iterload("file.nc",top="file.prmtop")   <- Loads in our simulation ('sim')
+>>> sim                                              <- Displays some information about 'sim'
+>>> nosolvent = sim['!:WAT,Na+,Cl-']                 <- 
+>>> sim[0].n_atoms                                   <- 
+>>> nosolvent[0].n_atoms                             <- 
+>>> sim.topology.n_residues                          <- 
+>>> nosolvent.topology.n_residues                    <- 
+>>> nosolvent.save(filename="edited.nc")             <- 
+```
+Here every 25th frame from a simulation is taken and the images are superpositioned on top of one another according to their backbone atoms (alpha carbons, carbonyl carbons, and nitrogens). The resulting simulation is saved.
+```
+>>> sim = pt.iterload("file.nc",top="file.prmtop")   <- Loads in our simulation ('sim')
+>>> sim                                              <- Displays some information about 'sim'
+>>> subset = sim[0:-1:25]                            <-
+>>> subset = sim.superpose(mask="@CA,C,N")           <-
+>>> sim.save(filename="edited.nc")                   <-
+```
 
-#### Functions and variables
-
-#### Editing parameter files (.prmtop)
+#### Modifying parameter files
+This code removes solvent residues (water, sodium and chloride ions) from a paremeter file
+```
+>>> top=pt.io.load_topology("file.prmtop")           <-
+>>> top                                              <-
+>>> top=pt.strip(top,":WAT,Na+,Cl-")                 <-
+>>> pt.io.save("vmd.prmtop",top,overwrite=True)      <-
+```
+Modifying parameter files is necessary to view simulations in VMD when the number of atoms in a simulation has been modified after the creation of the original parameter file. This can be the case when the `ntwprt` tag is used in a configuration file for pmemd.cuda, or when atoms and residues have been stripped from the simulation using pytraj like in the examples above.
 
 #### RMSD, RMSF, and graphing them in matplotlib
-
+With pytraj we can calculate certain statistics about our simulation
+```
+>>> ...
+>>> rmsd_values=pt.rmsd(sim,mask="@CA,C,N")
+>>> rmsf_values=pt.rmsf(sim,mask="@CA,C,N")
+>>> ...
+```
 
 ## Conclusion and More Information
+
+For more information on Amber masking 
+For more information on list splitting in python, 
+http://stackoverflow.com/questions/509211/explain-pythons-slice-notation. 
