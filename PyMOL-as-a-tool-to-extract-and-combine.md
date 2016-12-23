@@ -1,4 +1,4 @@
-## Manipulating objects in PyMOL
+## Manipulating and extracting objects
 #### Select
 After loading your protein into PyMOL, click on an object in the display screen to select that object. Alternatively, you can click on the objects in the sequence display, if it is turned on. You can click on multiple residues, and your selection will be stored with the name '(sele)'.
 
