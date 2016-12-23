@@ -1,5 +1,5 @@
-## mdmm-tutorials wiki
-Welcome to the mdmm-tutorials wiki! 
+## md-tutorials wiki
+Welcome to the md-tutorials wiki! 
 
 This wiki will walk you through how to run molecular dynamics simulations for a protein using Amber 16. It will also introduce some molecular visualization techniques and Linux.
 
