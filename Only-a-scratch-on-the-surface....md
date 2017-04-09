@@ -29,11 +29,6 @@ https://www.youtube.com/watch?v=XrdcGZppwI4
 The Future of MD (May 2014)
 https://www.youtube.com/watch?v=JmRSUEeqS0s 
 
-What MD simulations with proteins looks like (no waters shown)
-https://www.youtube.com/watch?v=NBfEJDQrKrA  
-Note: We can create our own videos in VMD
-​
-
 Anton: https://en.wikipedia.org/wiki/Anton_(computer)  
 Folding@Home: https://en.wikipedia.org/wiki/Folding@home  
 OpenMM (a Github project): http://openmm.org/
