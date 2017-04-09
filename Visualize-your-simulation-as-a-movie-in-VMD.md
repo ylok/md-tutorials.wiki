@@ -66,3 +66,5 @@ In the menu-bar of the VMD Main Window, go to _Graphics -> Colors..._. Set the c
 ## Conclusion and More Information
 
 For more information on VMD, see <http://www.ks.uiuc.edu/Research/vmd/> . Also, check out this introductory tutorial on PubMed Central <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2972669/> . There is a section in this tutorial about making movie files in VMD. 
+
+An MD movie: <https://www.youtube.com/watch?v=NBfEJDQrKrA>
